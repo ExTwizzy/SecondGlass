@@ -4,9 +4,9 @@
 
 ### Give your old Android device a second life as a PC monitor
 
-[![Downloads](https://img.shields.io/github/downloads/OWNER/secondglass/total?style=for-the-badge&color=2ea44f)](https://github.com/OWNER/secondglass/releases)
-[![Stars](https://img.shields.io/github/stars/OWNER/secondglass?style=for-the-badge&color=f5c518)](https://github.com/OWNER/secondglass/stargazers)
-[![Release](https://img.shields.io/github/v/release/OWNER/secondglass?style=for-the-badge)](https://github.com/OWNER/secondglass/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/OWNER/secondglass/total?style=for-the-badge&color=2ea44f)](https://github.com/ExTiwzzy/secondglass/releases)
+[![Stars](https://img.shields.io/github/stars/ExTwizzy/secondglass?style=for-the-badge&color=f5c518)](https://github.com/ExTwizzy/secondglass/stargazers)
+[![Release](https://img.shields.io/github/v/release/ExTwizzy/secondglass?style=for-the-badge)](https://github.com/ExTwizzy/secondglass/releases/latest)
 
 ![Android](https://img.shields.io/badge/Android-4.0%2B-3DDC84?logo=android&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4)
@@ -14,7 +14,7 @@
 
 **English** · [Polski](READMEPL.md)
 
-[**⬇ Download the latest release**](https://github.com/OWNER/secondglass/releases/latest)
+[**⬇ Download the latest release**](https://github.com/ExTwizzy/secondglass/releases/latest)
 
 </div>
 

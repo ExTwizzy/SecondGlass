@@ -4,9 +4,9 @@
 
 ### Daj staremu Androidowi drugie życie jako monitor komputera
 
-[![Pobrania](https://img.shields.io/github/downloads/OWNER/secondglass/total?style=for-the-badge&color=2ea44f&label=pobrania)](https://github.com/OWNER/secondglass/releases)
-[![Gwiazdki](https://img.shields.io/github/stars/OWNER/secondglass?style=for-the-badge&color=f5c518&label=gwiazdki)](https://github.com/OWNER/secondglass/stargazers)
-[![Wydanie](https://img.shields.io/github/v/release/OWNER/secondglass?style=for-the-badge&label=wydanie)](https://github.com/OWNER/secondglass/releases/latest)
+[![Pobrania](https://img.shields.io/github/downloads/ExTwizzy/secondglass/total?style=for-the-badge&color=2ea44f&label=pobrania)](https://github.com/ExTwizzy/secondglass/releases)
+[![Gwiazdki](https://img.shields.io/github/stars/ExTwizzy/secondglass?style=for-the-badge&color=f5c518&label=gwiazdki)](https://github.com/ExTwizzy/secondglass/stargazers)
+[![Wydanie](https://img.shields.io/github/v/release/ExTwizzy/secondglass?style=for-the-badge&label=wydanie)](https://github.com/ExTwizzy/secondglass/releases/latest)
 
 ![Android](https://img.shields.io/badge/Android-4.0%2B-3DDC84?logo=android&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4)
@@ -14,7 +14,7 @@
 
 [English](README.md) · **Polski**
 
-[**⬇ Pobierz najnowsze wydanie**](https://github.com/OWNER/secondglass/releases/latest)
+[**⬇ Pobierz najnowsze wydanie**](https://github.com/ExTwizzy/secondglass/releases/latest)
 
 </div>
 

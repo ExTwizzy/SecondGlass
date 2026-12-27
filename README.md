@@ -4,7 +4,7 @@
 
 ### Give your old Android device a second life as a PC monitor
 
-[![Downloads](https://img.shields.io/github/downloads/OWNER/SecondGlass/total?style=for-the-badge&color=2ea44f)](https://github.com/ExTiwzzy/SecondGlass/releases)
+[![Downloads](https://img.shields.io/github/downloads/ExTwizzy/SecondGlass/total?style=for-the-badge&color=2ea44f)](https://github.com/ExTwizzy/SecondGlass/releases)
 [![Stars](https://img.shields.io/github/stars/ExTwizzy/SecondGlass?style=for-the-badge&color=f5c518)](https://github.com/ExTwizzy/SecondGlass/stargazers)
 [![Release](https://img.shields.io/github/v/release/ExTwizzy/SecondGlass?style=for-the-badge)](https://github.com/ExTwizzy/SecondGlass/releases/latest)
 
